@@ -2,4 +2,5 @@
 - **SAX** - Simple API for XML
 - **StAX** - Streaming API for XML
 - **XSLT** - Extensible Stylesheet Language Transformation
-- **PEG** - Parsing expression grammars
+- **PEG** - Parsing expression grammar
+- **CFG** - Context free grammar
